@@ -1,7 +1,7 @@
-# Madhav Store – E-commerce Sales Dashboard 🛒
+# E-commerce Sales Analysis Dashboard 🛒
 
 ## 📌 Project Overview
-This project analyzes Madhav Store's e-commerce sales using **Power BI**.  
+This project analyzes e-commerce store sales using **Power BI**.  
 The dashboard highlights revenue, profit trends, customer insights, product categories, and payment preferences.
 
 ---
@@ -39,7 +39,7 @@ Together, they provide a complete view of customer orders and sales performance.
 ---
 
 ## 📈 Dashboard Preview
-*(Add screenshot from your PDF here)*
+*<img width="1456" height="809" alt="image" src="https://github.com/user-attachments/assets/e57408ef-8c66-4bcb-a6d9-544f6b6a2302" />*
 
 ---
 
